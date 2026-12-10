@@ -7,12 +7,8 @@
     </p>
     <p>Cycle through the items inside a bundle with keyboard keys.</p>
     <p>
-        <a href="https://modrinth.com/mod/keyed-bundles">
-            <img alt="Modrinth Downloads" src="https://img.shields.io/modrinth/dt/keyed-bundles?logo=modrinth&logoColor=%2300AF5C&label=Downloads&color=%2300AF5C&link=https%3A%2F%2Fmodrinth.com%2Fmod%2Fkeyed-bundles" />
-        </a>
-        <a href="https://modrinth.com/mod/keyed-bundles">
-            <img alt="Modrinth Followers" src="https://img.shields.io/modrinth/followers/keyed-bundles?style=flat&logo=modrinth&label=Followers&logoColor=%2300AF5C&color=%2300AF5C&link=https%3A%2F%2Fmodrinth.com%2Fmod%2Fkeyed-bundles" />
-        </a>
+        <a href="https://modrinth.com/mod/keyed-bundles"><img alt="Modrinth Downloads" src="https://img.shields.io/modrinth/dt/keyed-bundles?logo=modrinth&logoColor=%2300AF5C&label=Downloads&color=%2300AF5C&link=https%3A%2F%2Fmodrinth.com%2Fmod%2Fkeyed-bundles" /></a>
+        <a href="https://modrinth.com/mod/keyed-bundles"><img alt="Modrinth Followers" src="https://img.shields.io/modrinth/followers/keyed-bundles?style=flat&logo=modrinth&label=Followers&logoColor=%2300AF5C&color=%2300AF5C&link=https%3A%2F%2Fmodrinth.com%2Fmod%2Fkeyed-bundles" /></a>
     </p>
 </div>
 

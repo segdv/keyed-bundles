@@ -3,7 +3,11 @@
     "package": "io.github.segdv.keyedbundles.client.mixin",
     "compatibilityLevel": "${java_compatibility}",
     "client": [
-        "AbstractContainerScreenMixin"
+        "AbstractContainerScreenMixin",
+        "AbstractContainerScreenAccessor",
+        "CreativeModeInventoryScreenMixin",
+        "KeyMappingAccessor",
+        "KeyMappingMixin"
     ],
     "injectors": {
         "defaultRequire": 1

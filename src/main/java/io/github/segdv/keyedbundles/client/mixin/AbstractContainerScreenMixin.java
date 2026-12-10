@@ -12,6 +12,10 @@ import net.minecraft.world.inventory.Slot;
 /*import net.minecraft.client.input.KeyEvent;
 *///?}
 
+//? if >=26.4 {
+/*import net.minecraft.client.gui.components.inventory.SlotWidget;
+*///?}
+
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -21,12 +25,17 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(AbstractContainerScreen.class)
 public abstract class AbstractContainerScreenMixin {
+    //? if >=26.4 {
+    /*@Shadow
+    protected abstract SlotWidget getHoveredSlot();
+    *///?} else {
     @Shadow
     protected Slot hoveredSlot;
 
     @Shadow
     @Final
     private List<ItemSlotMouseAction> itemSlotMouseActions;
+    //?}
 
     //? if >=1.21.9 {
     /*@Inject(method = "keyPressed", at = @At("HEAD"), cancellable = true)
@@ -50,6 +59,15 @@ public abstract class AbstractContainerScreenMixin {
     //?}
 
     private void keyedBundles$scroll(double scroll, CallbackInfoReturnable<Boolean> cir) {
+        //? if >=26.4 {
+        /*SlotWidget hovered = this.getHoveredSlot();
+        if (hovered == null || !hovered.slot().hasItem()) {
+            return;
+        }
+        if (hovered.mouseScrolled(0.0, 0.0, 0.0, scroll)) {
+            cir.setReturnValue(true);
+        }
+        *///?} else {
         if (this.hoveredSlot == null || !this.hoveredSlot.hasItem()) {
             return;
         }
@@ -61,5 +79,6 @@ public abstract class AbstractContainerScreenMixin {
                 return;
             }
         }
+        //?}
     }
 }
